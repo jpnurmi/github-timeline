@@ -14153,7 +14153,12 @@
     {
       "day": "2026-12-02T00:00:00Z",
       "open_issues": 31,
-      "open_prs": 13
+      "open_prs": 18
+    },
+    {
+      "day": "2026-12-03T00:00:00Z",
+      "open_issues": 31,
+      "open_prs": 15
     }
   ]
 }
