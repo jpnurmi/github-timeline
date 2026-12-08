@@ -14177,8 +14177,13 @@
     },
     {
       "day": "2026-12-07T00:00:00Z",
-      "open_issues": 31,
-      "open_prs": 16
+      "open_issues": 32,
+      "open_prs": 22
+    },
+    {
+      "day": "2026-12-08T00:00:00Z",
+      "open_issues": 32,
+      "open_prs": 19
     }
   ]
 }
