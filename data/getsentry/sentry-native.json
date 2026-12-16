@@ -14218,7 +14218,12 @@
     {
       "day": "2026-12-15T00:00:00Z",
       "open_issues": 29,
-      "open_prs": 19
+      "open_prs": 20
+    },
+    {
+      "day": "2026-12-16T00:00:00Z",
+      "open_issues": 29,
+      "open_prs": 16
     }
   ]
 }
